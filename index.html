@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Children's Song Book – Head, Shoulders, Knees and Toes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <main class="book-page">
+        <header class="page-header">
+          <p class="series-label">Children's Song Book · Pilot</p>
+          <h1 class="page-title">Head, Shoulders, Knees and Toes</h1>
+          <p class="page-subtitle">
+            One song · Four languages · Designed for young readers
+          </p>
+        </header>
+
+        <section class="lyrics-grid" aria-label="Song lyrics in four languages">
+          <!-- Finnish -->
+          <article class="lyrics-card" data-language="fi">
+            <header class="lyrics-header">
+              <div class="flag-and-name">
+                <span class="flag" aria-hidden="true">🇫🇮</span>
+                <span class="language-name">Suomi</span>
+              </div>
+              <span class="song-number" aria-label="Song number 1">1</span>
+            </header>
+            <h2 class="song-title">Pää, olkapää, peppu, polvet, varpaat</h2>
+            <p class="song-subtitle">Chorus (Finnish)</p>
+            <div class="lyrics-text">
+              <p>Pää, olkapää, peppu, polvet, varpaat</p>
+              <p>Polvet, varpaat</p>
+              <p>Pää, olkapää, peppu, polvet, varpaat</p>
+              <p>Polvet, varpaat</p>
+              <p>Silmät, korvat, poski, suu</p>
+              <p>Pää, olkapää, peppu, polvet, varpaat</p>
+            </div>
+          </article>
+
+          <!-- English -->
+          <article class="lyrics-card" data-language="en">
+            <header class="lyrics-header">
+              <div class="flag-and-name">
+                <span class="flag" aria-hidden="true">🇬🇧</span>
+                <span class="language-name">English</span>
+              </div>
+              <span class="song-number" aria-label="Song number 2">2</span>
+            </header>
+            <h2 class="song-title">Head, Shoulders, Knees and Toes</h2>
+            <p class="song-subtitle">Chorus (English)</p>
+            <div class="lyrics-text">
+              <p>Head, shoulders, knees and toes</p>
+              <p>Knees and toes</p>
+              <p>Head, shoulders, knees and toes</p>
+              <p>Knees and toes</p>
+              <p>Eyes and ears and mouth and nose</p>
+              <p>Head, shoulders, knees and toes</p>
+            </div>
+          </article>
+
+          <!-- German -->
+          <article class="lyrics-card" data-language="de">
+            <header class="lyrics-header">
+              <div class="flag-and-name">
+                <span class="flag" aria-hidden="true">🇩🇪</span>
+                <span class="language-name">Deutsch</span>
+              </div>
+              <span class="song-number" aria-label="Song number 3">3</span>
+            </header>
+            <h2 class="song-title">Kopf, Schulter, Knie und Fuß</h2>
+            <p class="song-subtitle">Refrain (German)</p>
+            <div class="lyrics-text">
+              <p>Kopf, Schulter, Knie und Fuß</p>
+              <p>Knie und Fuß</p>
+              <p>Kopf, Schulter, Knie und Fuß</p>
+              <p>Knie und Fuß</p>
+              <p>Augen, Ohren, Nase, Mund</p>
+              <p>Kopf, Schulter, Knie und Fuß</p>
+            </div>
+          </article>
+
+          <!-- Japanese -->
+          <article class="lyrics-card" data-language="ja">
+            <header class="lyrics-header">
+              <div class="flag-and-name">
+                <span class="flag" aria-hidden="true">🇯🇵</span>
+                <span class="language-name">日本語</span>
+              </div>
+              <span class="song-number" aria-label="Song number 4">4</span>
+            </header>
+            <h2 class="song-title">あたま かた ひざ ポン</h2>
+            <p class="song-subtitle">サビ（Japanese）</p>
+            <div class="lyrics-text">
+              <p>あたま かた ひざ ポン</p>
+              <p>ひざ ポン</p>
+              <p>あたま かた ひざ ポン</p>
+              <p>ひざ ポン</p>
+              <p>めと みみと くちと はな</p>
+              <p>あたま かた ひざ ポン</p>
+            </div>
+          </article>
+        </section>
+
+        <section
+          class="illustration-strip"
+          aria-label="Illustrations related to the song"
+        >
+          <div class="illustration-card">
+            <div class="illustration-icon" aria-hidden="true">🙂</div>
+            <p class="illustration-label">Head</p>
+          </div>
+          <div class="illustration-card">
+            <div class="illustration-icon" aria-hidden="true">🫲</div>
+            <p class="illustration-label">Shoulders</p>
+          </div>
+          <div class="illustration-card">
+            <div class="illustration-icon" aria-hidden="true">🦵</div>
+            <p class="illustration-label">Knees</p>
+          </div>
+          <div class="illustration-card">
+            <div class="illustration-icon" aria-hidden="true">🦶</div>
+            <p class="illustration-label">Toes</p>
+          </div>
+        </section>
+
+        <footer class="page-footer">
+          <p>
+            Concept sample · 10 songs · 4 languages · Layout and content
+            subject to change.
+          </p>
+        </footer>
+      </main>
+
+      <aside class="player-panel" aria-label="Song player">
+        <div class="player-card">
+          <h2 class="player-title">Listen to the song</h2>
+          <p class="player-subtitle">
+            Choose a language number and press play.
+          </p>
+
+          <div class="player-selector">
+            <label for="language-number" class="selector-label">
+              Language number
+            </label>
+            <div class="selector-row">
+              <select id="language-number" aria-label="Select language number">
+                <option value="1" selected>1 · Finnish</option>
+                <option value="2">2 · English</option>
+                <option value="3">3 · German</option>
+                <option value="4">4 · Japanese</option>
+              </select>
+            </div>
+            <p class="current-language" id="current-language-label">
+              Now selected: <strong>1 · Finnish</strong>
+            </p>
+          </div>
+
+          <button id="play-button" class="play-button">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            <span class="play-label">Play chorus</span>
+          </button>
+          <button id="pause-button" class="secondary-button">
+            Pause
+          </button>
+
+          <div class="player-status" id="player-status" aria-live="polite">
+            Ready to play Finnish version.
+          </div>
+
+          <div class="player-notes">
+            <p>
+              This player is designed for publisher preview. In the final
+              product, each number will trigger a professionally recorded
+              version of the song in the selected language.
+            </p>
+          </div>
+        </div>
+        <audio id="audio-element" preload="auto"></audio>
+      </aside>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
